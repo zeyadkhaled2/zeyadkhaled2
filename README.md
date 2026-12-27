@@ -17,7 +17,7 @@ Currently building **[Raketna](https://raketna.com)**, a live bilingual marketpl
 ## My everyday stack
 
 <p align="center">
-  <a href="https://github.com/LelouchFR/skill-icons"><img src="https://go-skill-icons.vercel.app/api/icons?i=typescript,javascript,python,html,css,react,nextjs,tailwindcss,reactnative,expo,zustand,shadcn,gsap,nodejs,expressjs,fastapi,postgresql,prisma,supabase,mongodb,sqlalchemy,pydantic,jwt,pytorch,tensorflow,opencv,pandas,numpy,scikitlearn,gemini,git,github,githubactions,docker,playwright,vercel,androidstudio,figma,blender,ffmpeg&amp;perline=10&amp;theme=dark" width="530" alt="TypeScript, JavaScript, Python, HTML, CSS, React, Next.js, Tailwind CSS, React Native, Expo, Zustand, shadcn/ui, GSAP, Node.js, Express, FastAPI, PostgreSQL, Prisma, Supabase, MongoDB, SQLAlchemy, Pydantic, JWT, PyTorch, TensorFlow, OpenCV, Pandas, NumPy, scikit-learn, Gemini, Git, GitHub, GitHub Actions, Docker, Playwright, Vercel, Android Studio, Figma, Blender, FFmpeg" /></a>
+  <a href="https://github.com/LelouchFR/skill-icons"><img src="assets/technology-logos.svg" width="530" alt="TypeScript, JavaScript, Python, HTML, CSS, React, Next.js, Tailwind CSS, React Native, Expo, Zustand, shadcn/ui, GSAP, Node.js, Express, FastAPI, PostgreSQL, Prisma, Supabase, MongoDB, SQLAlchemy, Pydantic, JWT, PyTorch, TensorFlow, OpenCV, Pandas, NumPy, scikit-learn, Gemini, Git, GitHub, GitHub Actions, Docker, Playwright, Vercel, Android Studio, Figma, Blender, FFmpeg" /></a>
 </p>
 
 <details>
