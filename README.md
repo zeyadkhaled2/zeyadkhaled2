@@ -17,16 +17,20 @@ Currently building **[Raketna](https://raketna.com)**, a live bilingual marketpl
 ## My everyday stack
 
 <p align="center">
-  <img src="assets/core-stack.svg" width="960" alt="TypeScript, JavaScript, Python, PostgreSQL, React, Next.js, Expo, FastAPI, Supabase, Docker, PyTorch and Playwright" />
+  <a href="https://github.com/LelouchFR/skill-icons"><img src="https://go-skill-icons.vercel.app/api/icons?i=typescript,javascript,python,html,css,react,nextjs,tailwindcss,reactnative,expo,zustand,shadcn,gsap,nodejs,expressjs,fastapi,postgresql,prisma,supabase,mongodb,sqlalchemy,pydantic,jwt,pytorch,tensorflow,opencv,pandas,numpy,scikitlearn,gemini,git,github,githubactions,docker,playwright,vercel,androidstudio,figma,blender,ffmpeg&amp;perline=10&amp;theme=dark" width="530" alt="TypeScript, JavaScript, Python, HTML, CSS, React, Next.js, Tailwind CSS, React Native, Expo, Zustand, shadcn/ui, GSAP, Node.js, Express, FastAPI, PostgreSQL, Prisma, Supabase, MongoDB, SQLAlchemy, Pydantic, JWT, PyTorch, TensorFlow, OpenCV, Pandas, NumPy, scikit-learn, Gemini, Git, GitHub, GitHub Actions, Docker, Playwright, Vercel, Android Studio, Figma, Blender, FFmpeg" /></a>
 </p>
 
-| Focus | Technologies |
-| :--- | :--- |
-| **Frontend & mobile** | React · Next.js · React Native · Expo · Tailwind CSS · Zustand · shadcn/ui · GSAP |
-| **Backend & data** | Node.js · Express · FastAPI · PostgreSQL · Supabase · Prisma · SQLAlchemy · Alembic · MongoDB · REST · JWT |
-| **Applied AI & ML** | LLM APIs · tool calling · RAG · PyTorch · TensorFlow · YOLOv8 · OpenCV · NumPy · Pandas · scikit-learn |
-| **Engineering workflow** | Git · GitHub Actions · Playwright · Docker Compose · Vercel · Android Studio |
-| **Design & media** | Figma · Remotion · Blender · FFmpeg · PySide6 |
+<details>
+<summary>Full technical stack</summary>
+
+- **Languages:** TypeScript, JavaScript, Python, SQL, HTML, CSS
+- **Web and mobile:** React, Next.js, React Native, Expo, Tailwind CSS, Zustand, shadcn/ui, GSAP
+- **Backend and data:** Node.js, Express, FastAPI, PostgreSQL, Supabase, Prisma, SQLAlchemy, Alembic, MongoDB, REST, JWT, Pydantic
+- **AI and ML:** LLM APIs, tool calling, RAG, PyTorch, TensorFlow, YOLOv8, OpenCV, NumPy, Pandas, scikit-learn
+- **Engineering:** Git, GitHub Actions, Playwright, Docker Compose, Vercel, Android Studio
+- **Design and media:** Figma, Remotion, Blender, FFmpeg, PySide6
+
+</details>
 
 ## Featured project
 
