@@ -1,49 +1,86 @@
-# Hi, I'm Ziad Khaled.
+<p align="center">
+  <img src="assets/profile-banner.svg" width="960" alt="Ziad Khaled — Full-stack software engineer. Web, mobile and applied AI." />
+</p>
 
-**Full-stack software engineer · Product builder · Applied AI**
+<p align="center">
+  <a href="https://www.ziadkhaled.me/"><strong>Portfolio</strong></a>
+  &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ziiadkhaled/"><strong>LinkedIn</strong></a>
+  &nbsp;·&nbsp; <a href="https://raketna.com"><strong>Raketna</strong></a>
+</p>
 
-I build web, mobile and AI-powered applications from the first prototype to deployment. I'm the founder of [Raketna](https://raketna.com), a live padel marketplace for Egypt, and a Computer Science graduate of Ain Shams University.
+## About me
 
-I enjoy solving problems where the frontend, APIs, data and user experience all need to work together.
+I'm a full-stack engineer and Computer Science graduate from Ain Shams University, Egypt. I build products from their first prototype to deployment, with a focus on clean interfaces, reliable APIs, secure data, and practical AI integrations.
 
-[Portfolio](https://www.ziadkhaled.me/) · [LinkedIn](https://www.linkedin.com/in/ziiadkhaled/) · [Raketna](https://raketna.com)
+Currently building **[Raketna](https://raketna.com)**, a live bilingual marketplace for padel gear, and its companion iOS application.
 
-## Selected work
+## My everyday stack
 
-| Project | What it does | Technologies |
-| :--- | :--- | :--- |
-| **[Raketna](https://raketna.com)** · [Web repository](https://github.com/zeyadkhaled2/padel-hub) | Live bilingual marketplace for buying, selling and swapping padel equipment. Search, seller profiles, media uploads, moderation, and direct WhatsApp contact. An iOS app is in development. | Next.js, TypeScript, Supabase, PostgreSQL, Expo |
-| **DevReps** · [Mobile](https://github.com/zeyadkhaled2/devreps-mobile) / [API](https://github.com/zeyadkhaled2/devreps-api) | Interactive technical interview practice with AI feedback, progress tracking, and visual data structure exercises. | React Native, Expo, Express, Prisma, PostgreSQL, Gemini |
-| **Yefhamak** · [Frontend](https://github.com/zeyadkhaled2/yefhamak) / [Backend](https://github.com/zeyadkhaled2/yefhamak-backend) | Egyptian Arabic shopping assistant MVP with LLM tool calling, stock reservations, order workflows and store-document retrieval. | Next.js, FastAPI, SQLAlchemy, PostgreSQL, Docker, RAG |
-| **[Crowd Anomaly Detection](https://github.com/zeyadkhaled2/crowd-anomaly-detection)** | Computer vision project combining YOLOv8 with a temporal 3D CNN; includes model evaluation, ablations and held-out testing. | Python, PyTorch, YOLOv8, OpenCV |
-| **[Z Studios](https://github.com/zeyadkhaled2/z-studios)** | Local voice restoration for creators: background noise and room echo reduction. Windows release in validation; this is the public support hub, not the application source. | Python, Qt / PySide6, FFmpeg, audio DSP |
-| **[Developer portfolio](https://www.ziadkhaled.me/)** · [Repository](https://github.com/zeyadkhaled2/portfolio-new) | Project case studies, selected client work and responsive web experiences. | Next.js, Tailwind CSS |
+<p align="center">
+  <img src="assets/core-stack.svg" width="960" alt="TypeScript, JavaScript, Python, PostgreSQL, React, Next.js, Expo, FastAPI, Supabase, Docker, PyTorch and Playwright" />
+</p>
 
-## Technical toolkit
-
-| Area | Technologies and tools |
+| Focus | Technologies |
 | :--- | :--- |
-| Languages | `TypeScript` · `JavaScript` · `Python` · `SQL` · `HTML` · `CSS` |
-| Frontend | React, Next.js, Tailwind CSS, Zustand, shadcn/ui, GSAP |
-| Mobile | React Native, Expo, Android Studio |
-| Backend & APIs | Node.js, Express, FastAPI, REST APIs, JWT, Pydantic |
-| Data | PostgreSQL, Prisma, Supabase, SQLAlchemy, Alembic, MongoDB |
-| Applied AI & ML | LLM APIs, tool calling, retrieval-augmented generation (RAG), PyTorch, TensorFlow, YOLOv8, OpenCV, Pandas, NumPy, scikit-learn |
-| Testing & delivery | Playwright, automated regression testing, Git, GitHub Actions, Docker Compose, Vercel |
-| Design & creative tooling | Figma, Remotion, Blender, FFmpeg |
+| **Frontend & mobile** | React · Next.js · React Native · Expo · Tailwind CSS · Zustand · shadcn/ui · GSAP |
+| **Backend & data** | Node.js · Express · FastAPI · PostgreSQL · Supabase · Prisma · SQLAlchemy · Alembic · MongoDB · REST · JWT |
+| **Applied AI & ML** | LLM APIs · tool calling · RAG · PyTorch · TensorFlow · YOLOv8 · OpenCV · NumPy · Pandas · scikit-learn |
+| **Engineering workflow** | Git · GitHub Actions · Playwright · Docker Compose · Vercel · Android Studio |
+| **Design & media** | Figma · Remotion · Blender · FFmpeg · PySide6 |
 
-## How I work
+## Featured project
 
-- **Product development:** turn user needs into practical, responsive interfaces; support English and Arabic RTL where relevant.
-- **Backend engineering:** design APIs and database schemas, validate inputs, and protect user data with authentication and authorization.
-- **Applied AI:** combine model capabilities with deterministic application logic, validated tool calls and fallbacks.
-- **Quality:** reproduce issues, build regression tests, review changes and measure performance before shipping.
-- **Deployment:** maintain documented setup, migrations, CI checks and production-ready release workflows.
+### Raketna / راكتنا
 
-My previous work includes client-facing web applications, payment portal features, API integrations and freelance product development.
+**Live product · Founder & Full-Stack Developer**
 
-## Let's connect
+Egypt's bilingual padel marketplace for buying, selling and swapping gear. Built the discovery experience, seller profiles, listing moderation, media pipeline and direct WhatsApp contact. The separate iOS app is in development.
 
-I'm open to software engineering, full-stack, mobile and applied AI opportunities, as well as technical integrations and freelance projects.
+<p align="center">
+  <a href="https://raketna.com"><img src="https://raw.githubusercontent.com/zeyadkhaled2/padel-hub/main/docs/screenshots/marketplace-desktop.png" width="100%" alt="Raketna web marketplace screenshot" /></a>
+</p>
 
-Explore my [portfolio](https://www.ziadkhaled.me/) for more context and demos, or connect with me on [LinkedIn](https://www.linkedin.com/in/ziiadkhaled/).
+`Next.js` `TypeScript` `Supabase` `PostgreSQL` `React Native` `Expo`
+
+[Live website](https://raketna.com) · [Web repository](https://github.com/zeyadkhaled2/padel-hub) · [Portfolio](https://www.ziadkhaled.me/)
+
+## Selected projects
+
+### DevReps — Technical interview practice
+
+Mobile app with AI-assisted interview feedback, interactive JavaScript puzzles, visual data structures and progress tracking. Built with a dedicated REST API and database.
+
+`React Native` `Expo` `Express` `Prisma` `PostgreSQL` `Gemini`  
+[Mobile application](https://github.com/zeyadkhaled2/devreps-mobile) · [Backend API](https://github.com/zeyadkhaled2/devreps-api)
+
+### Yefhamak — Arabic conversational commerce
+
+AI shopping assistant MVP with model tool calling, transactional stock reservations, order workflows and store-document retrieval. Application services enforce inventory correctness.
+
+`Next.js` `FastAPI` `SQLAlchemy` `PostgreSQL` `RAG` `Docker`  
+[Frontend](https://github.com/zeyadkhaled2/yefhamak) · [Backend](https://github.com/zeyadkhaled2/yefhamak-backend)
+
+### Crowd Anomaly Detection — Computer vision
+
+Hybrid YOLOv8 and 3D CNN pipeline for crowd behavior analysis, with motion features, model evaluation and held-out testing.
+
+`Python` `PyTorch` `YOLOv8` `OpenCV`  
+[Project repository](https://github.com/zeyadkhaled2/crowd-anomaly-detection)
+
+### Z Studios — Local audio restoration
+
+Desktop software for reducing background noise and room echo in audio and video. The first Windows release is in validation. The public repository is the support and download hub, not the application source.
+
+`Python` `Qt / PySide6` `FFmpeg` `Audio DSP`  
+[Official project hub](https://github.com/zeyadkhaled2/z-studios)
+
+## Engineering mindset
+
+- **Build for real users:** clean responsive UX, accessible interfaces and bilingual support when relevant.
+- **Keep systems reliable:** validated APIs, database constraints, authorization, regression tests and CI.
+- **Use AI responsibly:** model-powered workflows paired with deterministic application logic and fallbacks.
+- **Ship thoughtfully:** measurable performance, documented setup, migrations and release checks.
+
+My previous work includes client-facing web applications, payment portal features and API integrations. I'm open to software engineering, full-stack, mobile, applied AI and technical integration opportunities.
+
+[Explore more work →](https://www.ziadkhaled.me/)
