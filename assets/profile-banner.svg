@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
+  <title id="title">Ziad Khaled — Full-stack software engineer</title>
+  <desc id="desc">A dark graphite header with mint and blue accents, featuring web, mobile and applied AI.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#090e18"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#63e6be"/><stop offset="1" stop-color="#79a9ff"/></linearGradient>
+    <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke="#263247" stroke-opacity=".42"/></pattern>
+    <clipPath id="frame"><rect width="960" height="250" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="250" fill="url(#bg)"/>
+    <rect x="560" width="400" height="250" fill="url(#grid)"/>
+    <path d="M570 0H960V250H570Z" fill="#0a101c" fill-opacity=".36"/>
+    <path d="M0 248H960" stroke="url(#line)" stroke-width="4"/>
+    <rect x="34" y="26" width="139" height="28" rx="14" fill="#162638" stroke="#31445d"/>
+    <circle cx="49" cy="40" r="4" fill="#63e6be"/>
+    <text x="61" y="44" font-family="monospace" font-size="12" letter-spacing="1.25" fill="#bccfe8">AVAILABLE</text>
+    <text x="35" y="110" fill="#f5f8fc" font-family="Segoe UI, Arial, sans-serif" font-size="53" font-weight="750" letter-spacing="-1.8">ZIAD KHALED</text>
+    <text x="38" y="145" fill="#63e6be" font-family="monospace" font-size="21" font-weight="600">Full-stack software engineer</text>
+    <text x="38" y="181" fill="#c0ccdc" font-family="Segoe UI, Arial, sans-serif" font-size="16">I design, build and ship web, mobile and AI products.</text>
+    <text x="38" y="216" fill="#8195b0" font-family="monospace" font-size="12" letter-spacing="1.1">EGYPT  /  PRODUCT ENGINEERING</text>
+    <path d="M702 125H754M754 125V65H783M754 125H783M754 125V185H783" fill="none" stroke="url(#line)" stroke-width="1.5"/>
+    <circle cx="754" cy="125" r="4" fill="#63e6be"/>
+    <rect x="597" y="87" width="106" height="76" rx="14" fill="#131e30" stroke="#3b526f"/>
+    <path d="M624 109l-13 16 13 16M671 109l13 16-13 16M654 104l-15 42" stroke="#63e6be" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-family="monospace" font-size="15" font-weight="600" fill="#e7f0f9">
+      <rect x="783" y="45" width="142" height="40" rx="9" fill="#18283c" stroke="#35506f"/><circle cx="801" cy="65" r="4" fill="#79a9ff"/><text x="814" y="70">WEB</text>
+      <rect x="783" y="105" width="142" height="40" rx="9" fill="#142d2b" stroke="#356e60"/><circle cx="801" cy="125" r="4" fill="#63e6be"/><text x="814" y="130">MOBILE</text>
+      <rect x="783" y="165" width="142" height="40" rx="9" fill="#27243c" stroke="#5b5278"/><circle cx="801" cy="185" r="4" fill="#c5a8fc"/><text x="814" y="190">AI / ML</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="959" height="249" rx="18" fill="none" stroke="#30405a"/>
+</svg>
